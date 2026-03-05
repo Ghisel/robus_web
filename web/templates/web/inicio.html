@@ -1,0 +1,18 @@
+{% extends 'web/base.html' %}
+<section class="hero">
+    <h1>Aprendé Robótica y <span>Programación</span></h1>
+    <p>Desarrollá creatividad, lógica y pensamiento tecnológico mientras te divertís creando proyectos reales.</p>
+    <a href="#" class="btn">Comenzar Ahora</a>
+</section>
+
+{% block content %}
+<div class="hero">
+    <h1>ROBUS</h1>
+    <p>
+        Tecnología, creatividad y aprendizaje.
+        Formamos a niños y jóvenes en robótica y programación
+        con metodologías innovadoras y profesionales.
+    </p>
+    <a href="{% url 'servicios' %}" class="btn">Nuestros servicios</a>
+</div>
+{% endblock %}

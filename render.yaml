@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: gimnasio-bronx
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn robus_web.wsgi:application"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11

@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Robus | Educación en Robótica y Programación</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav>
+        <div class="logo" href="{% url 'inicio' %}">
+            <img src="{% static 'img/logoRobus.jpg' %}" alt="Robus Logo">
+        </div>
+
+        <div class="menu">
+            <a href="{% url 'inicio' %}">Inicio</a>
+            <a href="{% url 'nosotros' %}">Nosotros</a>
+            <a href="{% url 'novedades' %}">Novedades</a>
+            <a href="{% url 'servicios' %}">Servicios</a>
+            <a href="{% url 'contacto' %}">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- ================= CONTENIDO DINÁMICO ================= -->
+    {% block content %}
+    
+    {% endblock %}
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 Robus - Educación en Robótica y Programación</p>
+    </footer>
+
+</body>
+</html>
